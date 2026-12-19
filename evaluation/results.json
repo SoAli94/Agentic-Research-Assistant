@@ -1,0 +1,48 @@
+[
+    {
+        "question": "How can reinforcement learning be combined with model predictive control?",
+        "baseline": {
+            "unique_documents": 5,
+            "keyword_matching_documents": 5,
+            "keyword_match_rate": 1.0,
+            "validated_relations": 5,
+            "rejected_relations": 0,
+            "evidence_validation_rate": 1.0,
+            "tool_calls": 1,
+            "runtime_seconds": 2.31
+        },
+        "agent": {
+            "unique_documents": 5,
+            "keyword_matching_documents": 5,
+            "keyword_match_rate": 1.0,
+            "validated_relations": 5,
+            "rejected_relations": 0,
+            "evidence_validation_rate": 1.0,
+            "tool_calls": 1,
+            "runtime_seconds": 9.01
+        }
+    },
+    {
+        "question": "What methods are used to detect microplastics in water?",
+        "baseline": {
+            "unique_documents": 5,
+            "keyword_matching_documents": 3,
+            "keyword_match_rate": 0.6,
+            "validated_relations": 3,
+            "rejected_relations": 1,
+            "evidence_validation_rate": 0.75,
+            "tool_calls": 1,
+            "runtime_seconds": 3.88
+        },
+        "agent": {
+            "unique_documents": 5,
+            "keyword_matching_documents": 4,
+            "keyword_match_rate": 0.8,
+            "validated_relations": 5,
+            "rejected_relations": 1,
+            "evidence_validation_rate": 0.833,
+            "tool_calls": 1,
+            "runtime_seconds": 11.84
+        }
+    }
+]
